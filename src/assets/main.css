@@ -1,0 +1,47 @@
+@import './base.css';
+
+#app {
+  
+  margin: 0;
+  padding: 0;
+
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(0, 0%, 0%, 0.2);
+  }
+}
+
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(255, 0, 0);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: rgb(255, 255, 255); 
+}
+
+
+
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-image: url(https://images.pexels.com/photos/1341279/pexels-photo-1341279.jpeg?cs=srgb&dl=pexels-kaip-1341279.jpg&fm=jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+  }
+
+
